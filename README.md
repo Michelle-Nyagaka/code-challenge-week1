@@ -2,7 +2,7 @@
 
 Date, 2025/09/09
 
-By ~Michelle Nyagaka~
+By *Michelle Nyagaka*
 
 ## Description
 It's a repository that contains JavaScript files solving common problems.
